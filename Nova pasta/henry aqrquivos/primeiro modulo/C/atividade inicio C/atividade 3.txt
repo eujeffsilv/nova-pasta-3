@@ -1,0 +1,13 @@
+#include <stdio.h>
+
+int main() {
+    char nome[20];
+    int idade;
+    
+    printf("Digite sua idade ");
+    scanf("%d",&idade);
+    printf("Digite seu nome ");
+    scanf("%s",nome);
+    
+    printf("\nSeu nome é %s e sua idade é %d",nome,idade);
+}

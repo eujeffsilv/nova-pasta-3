@@ -1,0 +1,33 @@
+#include <stdio.h>
+
+int jaExiste(int vetor[], int tamanho, int numero){
+	int N_igual;
+	N_igual=vetor[1];
+	
+	for(int i=0;i<=9;i++){
+		if(vetor[i]==N_igual){
+			return 1;
+		}
+	return N_igual;
+}
+
+int main(){
+	int numeros[10],j,unicos;
+	
+	for(int i=0;i<=9;i++){
+		printf("digite um numero: ");
+		scanf("%d",&numeros[i]);
+	}
+	for (int i = 0; i < 10; i++) {
+        if (!jaExiste(int unicos, int j, int numeros[i])) {
+            unicos[j] = numeros[i];
+            j++;
+        }
+	}
+	for (int i = 0; i < j; i++) {
+        printf("%d ", unicos[i]);
+    }
+
+	return 0;
+    }
+}

@@ -1,0 +1,85 @@
+#include <stdio.h>
+
+//funcao para ler a matrizes
+int lerMatriz(int a[2][2]){
+    for(int i=0;i<=1;i++){
+        for(int j=0;j<=1;j++){
+            printf("Digite um numero: ");
+            scanf("%d",&a[i][j]);
+        }
+    }
+    return a[2][2];
+}
+//funcao para somar matrizes
+void somarMatrizes(int a[2][2], int b[2][2], float resultado[2][2]){
+    for(int i=0;i<=1;i++){
+        for(int j=0;j<=1;j++){
+            resultado[i][j]=a[i][j]+b[i][j];
+        }
+    }   
+}
+//funcao para subtrair matrizes
+void subtrairMatrizes(int a[2][2], int b[2][2], float resultado[2][2]){
+     for(int i=0;i<=1;i++){
+        for(int j=0;j<=1;j++){
+            resultado[i][j]=a[i][j]-b[i][j];
+        }
+    }   
+}  
+//funcao para multiplicar matrizes
+void multiplicarMatrizes(int a[2][2], int b[2][2], float resultado[2][2]){
+    for(int i=0;i<=1;i++){
+        for(int j=0;j<=1;j++){
+            resultado[i][j]=a[i][j]*b[i][j];
+        }
+    }   
+}
+//funcao para dividir matrizes
+void dividirMatrizes(int a[2][2], int b[2][2], float resultado[2][2]){
+    for(int i=0;i<=1;i++){
+        for(int j=0;j<=1;j++){
+            resultado[i][j]=a[i][j]/b[i][j];
+        }
+    }   
+}
+//imprimir os resultados
+void imprimirMatriz(float m[2][2]){
+   for(int i=0;i<=1;i++){
+        for(int j=0;j<=1;j++){
+            printf("%0.2f ",m[i][j]);
+        }
+        printf("\n");
+    }   
+}
+//funcao principal
+int main() {
+    int matrizA[2][2],matrizB[2][2];
+    float matrizR[2][2];
+    char opcao;
+    
+    lerMatriz(matrizA);
+    lerMatriz(matrizB);
+    printf("escolha uma das seguintes opções: + - * /\n");
+    scanf(" %c",&opcao);
+    
+    switch (opcao){
+        case '+':
+        somarMatrizes(matrizA,matrizB,matrizR);
+        imprimirMatriz(matrizR);
+        break;
+        case '-':
+        subtrairMatrizes(matrizA,matrizB,matrizR);
+        imprimirMatriz(matrizR);
+        break;
+        case '*':
+        multiplicarMatrizes(matrizA,matrizB,matrizR);
+        imprimirMatriz(matrizR);
+        break;
+        case '/':
+        dividirMatrizes(matrizA,matrizB,matrizR);
+        imprimirMatriz(matrizR);
+        break;
+    }
+    
+    return 0;
+}

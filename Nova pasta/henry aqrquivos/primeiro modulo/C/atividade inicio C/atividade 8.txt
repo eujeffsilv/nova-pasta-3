@@ -1,0 +1,14 @@
+#include <stdio.h>
+
+void main() {
+   int num;
+   
+   printf("Digite um número ");
+   scanf("%d",&num);
+   
+   while(num != 1 && num != 0 ){
+       printf("Número incorreto. Digite novamente: ");
+       scanf("%d",&num);
+   }
+   printf("Você acertou o número");
+}

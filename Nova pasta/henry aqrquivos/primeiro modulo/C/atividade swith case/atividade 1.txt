@@ -1,0 +1,43 @@
+#include <stdio.h> 
+
+void main() {
+    int idade,categoria; 
+    
+    printf("Digite sua idade ");
+    scanf("%d",&idade);
+    
+    if (idade<=12){
+        categoria=1;
+    }
+    else if(idade<=24){
+        categoria=2;
+    }
+    else if(idade<=65){
+        categoria=3;
+    }
+    else if(idade <= 90){
+        categoria=4;
+    }
+    
+    switch (categoria){
+        case 1:
+            printf("Você é uma criança\n");
+            break;
+        
+        case 2:
+            printf("Você é um adolescente\n");
+            break;
+        
+        case 3:
+            printf("Você é um adulto\n");
+            break;
+        
+        case 4:
+            printf("Você é um idoso\n");
+            break;
+        
+        default:
+            printf("Idade invalida\n");
+        }
+    }
+

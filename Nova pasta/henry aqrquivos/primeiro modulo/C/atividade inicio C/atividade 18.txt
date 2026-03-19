@@ -1,0 +1,16 @@
+#include <stdio.h>
+
+void main() {
+    int nota,media=0,quantN,i=1;
+    
+    printf("Digite a quantidade de notas: ");
+    scanf("%d",&quantN);
+    
+    for(i;i<=quantN;i++){
+        printf("Digite sua nota: ");
+        scanf("%d",&nota);
+        media=media+nota;
+    }
+    media=media/quantN;
+    printf("%d",media);
+}

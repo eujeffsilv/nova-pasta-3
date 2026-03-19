@@ -1,0 +1,17 @@
+#include <stdio.h>
+
+int main() {
+    int numerosA[5],numerosB[5];
+    
+    for(int i = 0;i<=4;i++){
+        printf("Digite um número: ");
+        scanf("%d",&numerosA[i]);
+    }
+    for(int i = 0;i<=4;i++){
+        numerosB[i]=numerosA[i]*2;
+        printf("%d\n",numerosB[i]);
+    }
+    
+
+    return 0;
+}

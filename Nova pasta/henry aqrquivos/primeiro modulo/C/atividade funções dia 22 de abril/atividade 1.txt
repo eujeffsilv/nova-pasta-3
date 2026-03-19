@@ -1,0 +1,21 @@
+#include <stdio.h>
+
+int somaT(int num){
+    int soma=0;
+    for(int i=1;i<=num;i++){
+        soma+=i;
+    }
+    printf("%d", soma);
+    return soma;
+}
+
+int main() {
+   int numero;
+   printf("Digite um número: ");
+   scanf("%d",&numero);
+   
+    somaT(numero);
+
+    return 0;
+} 
+

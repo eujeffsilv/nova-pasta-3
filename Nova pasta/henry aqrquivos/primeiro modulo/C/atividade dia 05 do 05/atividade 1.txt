@@ -1,0 +1,60 @@
+#include <stdio.h>
+
+//funcao para calcular media
+void media(int nums[10]){
+    int soma=0,mediaT;
+    
+    for(int i=0;i<=9;i++){
+        soma=soma + nums[i];
+    }
+    mediaT=soma/10;
+    printf("A media dos números acima é %d\n",mediaT);
+    
+}
+//funcao para encontrar o maior e menor
+void menor_maior(int nums[10]){
+    int maior,menor;
+    maior=nums[0];
+    menor=nums[0];
+    
+    for(int i=0;i<=9;i++){
+        if(nums[i]>maior){
+            maior=nums[i];
+        }
+        if(nums[i]<menor){
+            menor=nums[i];
+        }
+    }
+    printf("O numero menor é %d e o maior é %d\n",menor,maior);
+}
+//funcao para encontrar os pares e impares
+void par_impar(int nums[10]){
+    int quantP=0,quantI=0;
+    
+    for(int i=0;i<=9;i++){
+        if(nums[i] % 2==0){
+            quantP++;
+        }
+        else{
+            quantI++;
+        }
+    }
+    printf("A quantidade de pares é %d e a de impares é %d",quantP,quantI);
+}
+
+//funcao principal
+int main() {
+    int numeros[10];
+    
+    for(int i=0;i<=9;i++){
+        printf("Digite um número: ");
+        scanf("%d",&numeros[i]);
+    }
+    
+    media( numeros);
+    
+    menor_maior(numeros);
+    
+    par_impar(numeros);
+    return 0;
+}

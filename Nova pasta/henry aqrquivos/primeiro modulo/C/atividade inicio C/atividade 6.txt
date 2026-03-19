@@ -1,0 +1,17 @@
+#include <stdio.h>
+
+int main() {
+    int num1,num2,num3,soma;
+    
+    printf("Digite um número ");
+    scanf("%d",&num1);
+    printf("Digite um número ");
+    scanf("%d",&num2);
+    printf("Digite um número ");
+    scanf("%d",&num3);
+    soma = num1 + num2;
+    printf("A soma entre os números %d e %d é %d\n",num1,num2,soma);
+    if(soma<num3){
+        printf("a soma %d é menor que o terceiro número %d",soma,num3);
+    }
+}

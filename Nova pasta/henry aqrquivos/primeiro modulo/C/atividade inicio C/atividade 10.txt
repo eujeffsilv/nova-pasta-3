@@ -1,0 +1,23 @@
+#include <stdio.h>
+
+void main() {
+    int num,i=1,soma=0,produto=1;
+
+    printf("Digite um número: ");
+    scanf("%d",&num);
+
+    while(i<=num){
+      if(i % 2 == 0){
+        soma += i;
+      }
+      if(i % 2 != 0 ){;
+        produto *= i;
+        }
+        printf("%d ",i);
+      i++;
+    }
+    printf("\n %d \n",soma);
+    printf("%d \n",produto);
+    
+    }
+

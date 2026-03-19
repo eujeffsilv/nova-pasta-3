@@ -1,0 +1,15 @@
+#include <stdio.h>
+
+int main() {
+    int matrizM[2][3],soma=0;
+   
+   for(int i = 0;i < 2;i++){
+       for(int j = 0; j < 3;j++){
+           printf("Digite outro número: ");
+           scanf("%d",&matrizM[i][j]);
+           soma=soma+matrizM[i][j];
+       }
+   }
+     printf("%d ",soma);  
+   return 0;
+}

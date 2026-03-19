@@ -1,0 +1,14 @@
+#include <stdio.h>
+
+int main() {
+   int numeros[5]= {1,2,3,4,5},num;
+   
+   printf("Digite um número: ")
+   scanf("%d",&num)
+   
+   for(int i = 0;i < 5;i++){
+       if(num == numeros[3])
+       printf("Parabéns, você acertou!\n")
+   }
+    return 0;
+}

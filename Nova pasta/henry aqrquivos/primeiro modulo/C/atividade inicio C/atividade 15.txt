@@ -1,0 +1,13 @@
+#include <stdio.h>
+
+void main() {
+    int num,soma=0;
+    
+    while(num>0){
+        printf("Digite um número ");
+        scanf("%d",&num);
+        soma=soma+num;
+        printf("%d\n",soma);
+    }
+  }
+

@@ -1,0 +1,16 @@
+#include <stdio.h>
+
+void main() {
+    int num,i=1,fatorial;
+  
+
+    printf("Digite um número: ");
+    scanf("%d",&num);
+    printf("\n");
+    i=num;
+    while(i==num){
+      
+      i++;
+   }  
+    printf("%d",fatorial);
+  }

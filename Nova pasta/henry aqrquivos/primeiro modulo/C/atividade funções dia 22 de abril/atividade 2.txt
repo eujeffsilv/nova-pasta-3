@@ -1,0 +1,27 @@
+#include <stdio.h>
+
+int maiorV(int num1,int num2 ){
+    int maior=0;
+    if(num1>num2){
+        maior=num1;
+    }
+    else{
+        maior=num2;
+    }
+    printf("o número %d é maior ", maior);
+    return maior;
+}
+
+int main() {
+    int a,aa;
+    
+   printf("Digite um número: ");
+   scanf("%d",&a);
+   printf("Digite outro número: ");
+   scanf("%d",&aa);
+   
+   maiorV(a,aa);
+   
+    return 0;
+} 
+

@@ -1,0 +1,11 @@
+#include <stdio.h>
+
+void main() {
+    int num, i=1;
+
+    num=11;
+    while(num>i){
+       num--;
+       printf("%d ",num);
+    }
+}

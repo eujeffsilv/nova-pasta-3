@@ -1,0 +1,15 @@
+#include <stdio.h>
+
+int main() {
+    int idade,i=1;
+    
+    printf("digite sua idade: ");
+    scanf("%d",&idade);
+    
+    while(idade<=0){
+        printf("idiade invalida! digite novamente: ");
+        scanf("%d",&idade);
+    }
+    printf("idade valida");   
+    return 0;
+}

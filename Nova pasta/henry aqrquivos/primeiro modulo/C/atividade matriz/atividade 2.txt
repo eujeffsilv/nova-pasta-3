@@ -1,0 +1,22 @@
+#include <stdio.h>
+
+int main() {
+    int matriz[5][5],maior;
+    
+   for(int i=0;i<5;i++){
+       for(int j = 0;j<5;j++){
+           printf("Digite um número: ");
+           scanf("%d",&matriz[i][j]);
+       }
+   }
+   maior=matriz[0][0];
+   for(int i =0;i<5;i++){
+       for(int j = 0;j<5;j++){
+           if(matriz[i][j]>=maior){
+               maior=matriz[i][j];
+           }
+       }
+   }
+   printf("%d",maior);
+   return 0;
+}

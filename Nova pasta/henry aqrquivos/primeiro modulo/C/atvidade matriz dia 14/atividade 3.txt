@@ -1,0 +1,24 @@
+#include <stdio.h>
+
+int main() {
+    int matriz[3][3],num,quant=0;
+
+    for(int i = 0;i<3;i++){
+        for(int j = 0;j<3;j++){
+            printf("Digite um número: \n");
+            scanf("%d",&matriz[i][j]);
+        }
+    } 
+    printf("Selecione um número: ");
+    scanf("%d",&num);
+    
+    for(int i = 0;i<3;i++){
+        for(int j = 0;j<3;j++){
+            if(matriz[i][j]==num){
+                quant++;
+            }
+        }
+    }
+    printf("%d\n",quant);
+    return 0;
+}

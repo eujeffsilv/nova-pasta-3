@@ -1,0 +1,42 @@
+#include <stdio.h>
+
+int funcao(int numA,char simboloA,int numB ){
+    float resultado=0;
+    switch(simboloA){
+        case '+':
+        resultado = numA+numB;
+        printf("A soma entre %d e %d é %f",numA,numB,resultado);
+        break;
+        case '-':
+        resultado=numA-numB;
+        printf("A subtração entre %d e %d é %f",numA,numB,resultado);
+        break;
+        case '*':
+        resultado=numA*numB;
+        printf("A multiplição entre %d e %d é %f",numA,numB,resultado);
+        break;
+        case '/':
+        resultado=numA/numB;
+        printf("A divisão entre %d e %d é %f",numA,numB,resultado);
+        break;
+        default:
+        printf("simbolo invalido!!");
+        break;
+        }
+    return resultado;
+    }
+    
+int main() {
+    int num1,num2; char simbolo;
+    
+   printf("Digite um número: ");
+   scanf("%d",&num1);
+   printf("Digite a operação a ser escolhida: ");
+   scanf(" %c",&simbolo);
+   printf("Digite o segundo numero: ");
+   scanf("%d",&num2);
+   
+   funcao(num1,simbolo,num2);
+   
+    return 0;
+}

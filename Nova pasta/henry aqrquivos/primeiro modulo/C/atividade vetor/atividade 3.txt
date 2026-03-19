@@ -1,0 +1,17 @@
+#include <stdio.h> 
+
+void main() {
+    int numeros[5],media=0;
+
+		for(int i = 0;i < 5;i++){
+			printf("digite um número ");
+			scanf("%d",&numeros[i]);
+			media=media+numeros[i];
+		}
+		media=media/5;
+		for(int i = 0;i < 5;i++){
+		    if(media <= numeros[i]){
+		        printf("%d\n",numeros[i]);
+		    }
+		}
+}

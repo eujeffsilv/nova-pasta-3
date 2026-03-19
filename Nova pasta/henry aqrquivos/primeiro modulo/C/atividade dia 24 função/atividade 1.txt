@@ -1,0 +1,21 @@
+#include <stdio.h>
+
+int fatorial(int n){
+    int fatorialT=1;
+    
+    for (int i = 1; i <= n; i++) {
+    fatorialT *= i; 
+    }
+    printf("O fatorial de %d é %d",n,fatorialT);
+    return fatorialT;
+}
+
+int main() {
+    int num;
+    printf("Digite um número: ");
+    scanf("%d",&num);
+    
+    fatorial(num);
+
+    return 0;
+}

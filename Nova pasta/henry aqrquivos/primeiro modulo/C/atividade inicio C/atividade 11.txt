@@ -1,0 +1,13 @@
+#include <stdio.h>
+
+void main() {
+    int num,i=1,resultado;
+
+    printf("Digite um número: ");
+    scanf("%d",&num);
+
+    for(i;i<=10;i++){
+      resultado=num*i;
+      printf("%d * %d = %d\n",num,i,resultado);
+    }
+  }

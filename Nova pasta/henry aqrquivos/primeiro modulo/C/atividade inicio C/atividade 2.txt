@@ -1,0 +1,12 @@
+#include <stdio.h>
+
+void main() {
+    int num,antecessor,sucessor;
+    
+    printf("Digite um número: ");
+    scanf("%d",&num);
+    
+    antecessor=num-1;
+    sucessor=num+1;
+    printf("O sucessor do seu número sera %d e antecessor sera %d",sucessor,antecessor);
+}
